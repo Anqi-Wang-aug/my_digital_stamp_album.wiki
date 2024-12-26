@@ -12,5 +12,5 @@ Users = everyone on this site
 
 1. All users can browse stamp info.
 2. All users can filter stamps based on a few property values. E.g. all American stamps are displayed by select country/region=='USA'
-3. Only [[admins|Admin]] can have write access to the stamp database through [[Admin Panel]]. 
+3. Only [[admins|Admin]] can have write access to the [[stamp database | Stamp Database]] through [[Admin Panel]]. 
 
