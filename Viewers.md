@@ -1,5 +1,10 @@
-All are welcome to this site. However, viewers are divided into two categories by access: 
+All are welcome to this site. However, viewers are divided into two categories by access: guests and admins
 
-1. Guests: can view stamp info
-2. Admins: can view stamps + access to admin panels
+## Guests
+
+Guests has only read access to this site. Thus, they can only view stamp info
+
+## Admins
+
+Admins can login to the [[Admin Panel]] to perform changes on stamp database
 
