@@ -2,7 +2,9 @@ All are welcome to this site. However, viewers are divided into two categories b
 
 ## Guests
 
-Guests has only read access to this site. Thus, they can only view stamp info
+Guests has only read access to this site. Thus, they can:
+
+1. Browse stamp info
 
 ## Admins
 
